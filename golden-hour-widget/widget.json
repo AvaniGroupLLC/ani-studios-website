@@ -1,0 +1,22 @@
+{"skill": "73165ebf.60f5f5d9", "harness": "1.1", 
+  "name": "Golden Hour",
+  "prompt": "Golden hour and blue hour. Uses my phone's location to show today's sunrise, sunset and the two light windows, with a live countdown to the next one.",
+  "look": {
+    "level": 3,
+    "style": "Day light strip",
+    "idea": "How long until golden hour, and when",
+    "hero": "Live countdown to the next golden hour",
+    "archetype": "number",
+    "palette": "deep dusk blue ground, white ink, amber for golden hour, light blue for blue hour",
+    "type": "default"
+  },
+  "hosts": [],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 30 },
+    { "kind": "poll", "origin": "inferred", "minutes": 60 }
+  ]
+}
